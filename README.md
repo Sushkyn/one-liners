@@ -1,7 +1,7 @@
 ## Linux
 
 ```bash 1.
-ssh user@remote 'bash -c "while :; do printf \"> \"; read c; \$c > /dev/pts/1; done"'
+ssh -p port user@remote && tmux
 ```
 
 ```bash 2.
